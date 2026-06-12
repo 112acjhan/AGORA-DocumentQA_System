@@ -7,7 +7,7 @@ This project builds a retrieval-augmented question-answering system over the AGO
 The assessment asks for useful, accurate, and grounded answers over a document corpus. I chose RAG instead of supervised classification because the corpus contains rich text but incomplete and partially unvalidated labels. In this case, RAG better matches open-ended question answering.
 
 ## Data
-Download the AGORA dataset from Kaggle and place files under:
+Download the AGORA dataset from Kaggle (https://www.kaggle.com/datasets/umerhaddii/ai-governance-documents-data) and place files under:
 
 data/raw/
 
