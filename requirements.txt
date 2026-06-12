@@ -1,0 +1,8 @@
+# python == 3.12.3
+
+pandas
+pyarrow
+faiss-cpu
+sentence-transformers
+google-genai
+streamlit
